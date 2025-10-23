@@ -1,0 +1,14 @@
+services:
+  # name of the service!
+  analysis:
+    # This tells Compose: "Don't look for an image on Docker Hub,
+    # build it from the Dockerfile in the current directory ('.')"
+    build: .
+    volumes:
+      # Mounts the current host directory ('.')
+      # to the '/data' directory inside the container.
+      - .:/app
+    
+    # keep the container running in the background.
+
+    entrypoint: ["tail", "-f", "/dev/null"]
