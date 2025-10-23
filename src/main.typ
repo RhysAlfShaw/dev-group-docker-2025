@@ -56,7 +56,6 @@
   - What does this mean?
 
   - This is bad for reproducibility in Astrophysics.
-
 ]
 
 #slide(title: "It works on my Machine")[
@@ -76,7 +75,6 @@
   Before containers: chaos, different-sized boxes, things broke.
 
   After containers: A standard box. Doesn't matter what's inside (code, dependencies, OS files), it ships and runs identically everywhere.
-
   
 ]
 
@@ -176,6 +174,26 @@ Builds images and starts all services in the background.
   - Defines images, environment variables, volumns and network settings.
 
   - Makes deploying containers easy!
+]
+
+#slide(title:"What I use docker for!")[
+  - Moving working code to HPC
+
+  - Deploying a multiple service application. (Instrustry placement).
+  
+  - Development containers (write code in a docker container!).
+  
+  - Quickly building and deploying opensource tools (Its just docker-compose up).
+  
+  - Provide a reproducible environement for my code.
+]
+
+#slide(title:"Other container software")[
+  Docker is not the only containerising software. There is also:
+  - Sigularity (present on Isambard systems).
+  - Containerd.
+  - Podman.
+  - and others...
 ]
 
 #title-slide("AOB?")
