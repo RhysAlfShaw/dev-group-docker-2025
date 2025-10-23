@@ -12,7 +12,7 @@
 #front-slide(
   title: "Docker: It works on my Machine",
   subtitle: [
-    A introduction to reproducible code
+    A Introduction to Reproducible Code
     ],
   authors: "Rhys Shaw",
   info: [
@@ -26,7 +26,7 @@
 #front-slide(
   title: "Docker: It works on my Machine",
   subtitle: [
-    A introduction to reproducible code
+    A Introduction to Reproducible Code
     ],
   authors: "Rhys Shaw",
   info: [
@@ -35,7 +35,6 @@
 )
 
 #slide(title: "It works on my Machine")[
-  // The title appears first.
 
   - Who has used or heard the phrase "It works on my machine"?
 
@@ -43,7 +42,6 @@
 ]
 
 #slide(title: "It works on my Machine")[
-  // The title appears first.
 
   - Who has used or heard the phrase "It works on my machine"?
 
@@ -52,7 +50,16 @@
 ]
 
 #slide(title: "It works on my Machine")[
-  // The title appears first.
+
+  - Who has used or heard the phrase "It works on my machine"?
+
+  - What does this mean?
+
+  - This is bad for reproducibility in Astrophysics.
+
+]
+
+#slide(title: "It works on my Machine")[
 
   - Who has used or heard the phrase "It works on my machine"?
 
@@ -79,7 +86,7 @@
 
 - *Container*: A running instance of an image. It's the "box" in action. It's lightweight, isolated, and disposable.
 
-- *Dockerfile*: A plain text recipe file. It lists the step-by-step instructions to build your image. This is the key to reproducibility.
+- *Dockerfile*: A plain text file. It lists the step-by-step instructions to build your image. This is the key to reproducibility.
 ]
 
 #title-slide("Demo!")
@@ -143,7 +150,7 @@ Remove an image.
 
 Building Your Own:
 
-- ``` docker build -t my-astro-image:1.0 .```
+- ``` docker build -t my_image:verions_tag .```
 
 Build an image from a Dockerfile in the current directory.
 
@@ -159,18 +166,11 @@ Builds images and starts all services in the background.
 
 - ``` docker-compose down```
 
-Stops and removes services, networks (use -v to remove volumes).
-
-- ``` docker-compose run --rm <service_name> <command>```
-
-Run a one-off command for a service (e.g., your analysis script).
-
-- ``` docker-compose exec <service_name> bash```])
-
+])
 
 ]
 
-#slide(title:"Docker Compose: managin multiple containers")[
+#slide(title:"Docker Compose: managing multiple containers")[
   - A single docker-compose.yml to describe all your services:
 
   - Defines images, environment variables, volumns and network settings.
@@ -179,3 +179,4 @@ Run a one-off command for a service (e.g., your analysis script).
 ]
 
 #title-slide("AOB?")
+#title-slide("Pub?")
